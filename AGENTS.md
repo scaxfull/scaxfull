@@ -1,0 +1,3 @@
+# Instructions permanentes de vérification
+
+Avant chaque vérification demandée ou initiée, lire et appliquer [AUDIT_PROTOCOL.md](AUDIT_PROTOCOL.md). Lire aussi les décisions, DONE/TODO, état actif, changelog et instructions de la branche et du projet. Les contraintes spécifiques et les autorisations de l'auteur restent applicables. Ne jamais confondre CI, mock, recette réelle et publication. Toute régression terrain réouvre le gate; aucune promotion implicite. Consigner les preuves et limites sur Git. Cette directive documentaire ne donne aucune autorisation de modifier le runtime ou de publier.
